@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mi Tienda - Producto</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+
+<body>
+  <nav class="navbar navbar-expand-lg navbar-light bg-light">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">Mi Tienda</a>
+      <div class="collapse navbar-collapse">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="cart.html">Carro <span id="cart-count"
+                class="badge bg-danger ms-1">0</span></a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container py-4">
+    <div id="product-detail">
+      <div class="row g-4">
+        <div class="col-md-5">
+          <img id="prod-img" src="" alt="" class="img-fluid">
+        </div>
+        <div class="col-md-7">
+          <h2 id="prod-title"></h2>
+          <div id="prod-price" class="h4 text-primary"></div>
+          <p id="prod-desc"></p>
+          <button id="prod-btn" class="btn btn-success js-buy" data-id="">Agregar al carrito</button>
+          <a href="index.html" class="btn btn-secondary ms-2">Volver</a>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="bg-light py-4 mt-auto">
+    <div class="container text-center small text-muted">
+      <div>Mi Tienda • Calle Falsa 123 • contacto@mitienda.dev</div>
+    </div>
+  </footer>
+
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+
+</html>
